@@ -4,6 +4,10 @@
 
 Open Resumes is a Resume generator that takes several fields which are generally included in resumes like education, technical skills, achievements, projects, experience, etc as inputs from a user-friendly form and generates resumes. It is an authenticated web application for IIT Guwahati students built with Django framework. It makes the process of making resumes easier and faster.
 
+### Architecture
+
+<img width="5332" height="7052" alt="nikitha2309-openresumes-diagram (1)" src="https://github.com/user-attachments/assets/7fd5974b-0b63-40ec-8222-7c279c2da61e" />
+
 
 ### Environment Setup Locally
 
